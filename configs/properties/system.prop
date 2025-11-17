@@ -88,3 +88,13 @@ wifi.tethering.interface=ap0
 
 # Zygote
 zygote.critical_window.minute=10
+
+# mistos
+ro.mist.display=1080 x 2400, 120 hz
+ro.mist.battery=5000 mAh
+ro.mist.soc=MTK Helio G99
+ro.mist.camera=64MP + 2MP
+ro.mist.front=32MP
+ro.mist.platform=mt6789
+ro.mist.screen=6.67
+ro.mist.device.name=TECNO POVA 5
